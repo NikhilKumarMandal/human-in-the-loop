@@ -1,0 +1,16 @@
+{
+  "name": "human-in-loop",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.9",
+    "langchain": "^1.2.4"
+  }
+}
